@@ -2,5 +2,8 @@
 
 An simple on-memory logger for Node.js / io.js app
 
-## Example apps
-* [Electron app](example-electron) - Usage on Electron app
+## Examples
+* [Electron](example-electron) - Usage on Electron app
+
+----
+[Back top project page](https://github.com/mugifly/node-onmem-logger)
